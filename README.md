@@ -8,6 +8,10 @@ Open `index.html` in a modern browser. No build step or external JavaScript libr
 
 The app supports team scoring, a configurable item bank, item/source validation, optional image checks, audience display, and JSON/CSV import and export.
 
+## Use the supplied item bank
+
+The companion bank is `data/item-bank.json` (206 items). In the game, open **Item Manager → Import JSON** and select that file. Importing replaces the item bank currently saved in this browser; the imported bank is then kept in local storage.
+
 ## Data and privacy
 
 Game settings, scores, and item-bank edits are saved in the browser's local storage. The page does not send game data to a server. Images use URLs in the item bank; displaying images or choosing **Check Images** may contact those image hosts. CSV and JSON exports are downloaded locally.
